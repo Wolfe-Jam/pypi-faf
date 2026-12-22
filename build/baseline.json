@@ -1,26 +1,26 @@
 {
   "claude-fafm-sdk": {
-    "through": "2026-12-20",
-    "total": 3797
+    "through": "2026-12-21",
+    "total": 3819
   },
   "faf-agent-mcp": {
-    "through": "2026-12-20",
-    "total": 1179
+    "through": "2026-12-21",
+    "total": 1195
   },
   "faf-python-sdk": {
-    "through": "2026-12-20",
-    "total": 4465
+    "through": "2026-12-21",
+    "total": 4500
   },
   "gemini-faf-mcp": {
-    "through": "2026-12-20",
-    "total": 9504
+    "through": "2026-12-21",
+    "total": 9530
   },
   "grok-faf-voice": {
-    "through": "2026-12-20",
-    "total": 1873
+    "through": "2026-12-21",
+    "total": 1876
   },
   "slash-tokens": {
-    "through": "2026-12-20",
-    "total": 575
+    "through": "2026-12-21",
+    "total": 580
   }
 }
